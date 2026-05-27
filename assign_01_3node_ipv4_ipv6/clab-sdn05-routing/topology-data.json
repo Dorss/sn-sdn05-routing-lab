@@ -1,0 +1,256 @@
+{
+  "name": "sdn05-routing",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-72c7be1e964b",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFDurDidRG2BEpnI7TqpBUyFgD/2pVyUQiSAbhsFWcWa"],
+  "nodes": {
+    "hs1": {
+      "index": "0",
+      "shortname": "hs1",
+      "longname": "clab-sdn05-routing-hs1",
+      "fqdn": "hs1.sdn05-routing.io",
+      "group": "",
+      "labdir": "/home/dorsa-hajizadeh/sn-sdn05-routing-lab/assign_01_3node_ipv4_ipv6/clab-sdn05-routing/hs1",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.8",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::8",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-72c7be1e964b",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/dorsa-hajizadeh/sn-sdn05-routing-lab/assign_01_3node_ipv4_ipv6/clab-sdn05-routing/hs1",
+        "clab-node-longname": "clab-sdn05-routing-hs1",
+        "clab-node-name": "hs1",
+        "clab-node-type": "",
+        "clab-owner": "dorsa-hajizadeh",
+        "clab-topo-file": "/home/dorsa-hajizadeh/sn-sdn05-routing-lab/assign_01_3node_ipv4_ipv6/sdn05.clab.yml",
+        "containerlab": "sdn05-routing"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "hs2": {
+      "index": "1",
+      "shortname": "hs2",
+      "longname": "clab-sdn05-routing-hs2",
+      "fqdn": "hs2.sdn05-routing.io",
+      "group": "",
+      "labdir": "/home/dorsa-hajizadeh/sn-sdn05-routing-lab/assign_01_3node_ipv4_ipv6/clab-sdn05-routing/hs2",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.7",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::7",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-72c7be1e964b",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/dorsa-hajizadeh/sn-sdn05-routing-lab/assign_01_3node_ipv4_ipv6/clab-sdn05-routing/hs2",
+        "clab-node-longname": "clab-sdn05-routing-hs2",
+        "clab-node-name": "hs2",
+        "clab-node-type": "",
+        "clab-owner": "dorsa-hajizadeh",
+        "clab-topo-file": "/home/dorsa-hajizadeh/sn-sdn05-routing-lab/assign_01_3node_ipv4_ipv6/sdn05.clab.yml",
+        "containerlab": "sdn05-routing"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "rt1": {
+      "index": "2",
+      "shortname": "rt1",
+      "longname": "clab-sdn05-routing-rt1",
+      "fqdn": "rt1.sdn05-routing.io",
+      "group": "",
+      "labdir": "/home/dorsa-hajizadeh/sn-sdn05-routing-lab/assign_01_3node_ipv4_ipv6/clab-sdn05-routing/rt1",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.9",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::9",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-72c7be1e964b",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/dorsa-hajizadeh/sn-sdn05-routing-lab/assign_01_3node_ipv4_ipv6/clab-sdn05-routing/rt1",
+        "clab-node-longname": "clab-sdn05-routing-rt1",
+        "clab-node-name": "rt1",
+        "clab-node-type": "",
+        "clab-owner": "dorsa-hajizadeh",
+        "clab-topo-file": "/home/dorsa-hajizadeh/sn-sdn05-routing-lab/assign_01_3node_ipv4_ipv6/sdn05.clab.yml",
+        "containerlab": "sdn05-routing"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "hs1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:02:9c:34",
+          "peer": "z"
+        },
+        "z": {
+          "node": "rt1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:e0:f5:3d",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "rt1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:fd:a3:99",
+          "peer": "z"
+        },
+        "z": {
+          "node": "hs2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:97:38:a8",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}
